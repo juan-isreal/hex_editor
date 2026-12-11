@@ -12,7 +12,7 @@ def main():
     mainbox = ctk.CTkTextbox(master=root, font=("Courier", 14), wrap="none")
     mainbox.pack(expand=True, fill="both", padx=15, pady=15)
     def save_file():
-        filename = "hex"
+        filename = "~/\"Hex Editor\"/hex"
         editor.edit((mainbox.get('0.0', 'end-1c').replace('\n', '')), filename)
         subprocess.run(["chmod","+x",filename])
     saveButton = ctk.CTkButton(master=root, text="Save", command=save_file)

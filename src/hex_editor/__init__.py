@@ -1,4 +1,4 @@
-from . import gui
+from hex_editor import gui
 
 def main() -> None:
     gui.main()
