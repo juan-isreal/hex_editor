@@ -1,2 +1,6 @@
+from . import gui
+
 def main() -> None:
-    print("Hello from hex-editor!")
+    gui.main()
+if __name__ == "__main__":
+    main()
